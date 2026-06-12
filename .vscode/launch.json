@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "CUDA C++: Launch",
+            "type": "cuda-gdb",
+            "request": "launch",
+            "program": "/home/zhanglong/Documents/workspace/cuda_lll_baseAlg/cuda_lll_1.2.1c-version/main",
+            "preLaunchTask": "mynvcc"
+        }
+    ]
+}
